@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang ="en">
+<head>
+<title>Student Registration Form</title>
+</head>
+
+<body>
+
+<h1 align="center">Student Registration Form</h1>
+<hr>
+<form method="post" action="submit.html" align="center">
+
+<p>
+<label>Full Name: </label>
+<input type="text" name="fullname" placeholder="Enter your full name" required>
+</p>
+
+<p>
+<label>Father's Name: </label>
+<input type="text" name="fathername" placeholder="Enter your father's name" required>
+</p>
+
+<p>
+<label>Email Address: </label>
+<input type="email" name="email" placeholder="Enter a valid email address" required>
+</p>
+
+<p>
+<label>Password: </label>
+<input type="password" name="password" placeholder="Enter your password" required>
+</p>
+
+<p>
+<label>Confirm Password: </label>
+<input type="password" name="confirmpassword" placeholder="Confirm your password" required>
+</p>
+
+<p>
+<label>Gender: </label>
+<input type="radio" name="gender" value="male" required> Male
+<input type="radio" name="gender" value="female" required> Female
+<input type="radio" name="gender" value="others" required> Others
+</p>
+
+<p>
+<label>Course: </label>
+<select name="course" required>
+<option value="">--Select Course--</option>
+<option value="btech">B.Tech</option>
+<option value="bca">BCA</option>
+<option value="mba">MBA</option>
+<option value="mca">MCA</option>
+</select>
+</p>
+
+<p>
+<label>Residential Address: </label><br>
+<textarea rows="5" cols="50" placeholder="Enter your residential address"></textarea>
+</p>
+
+<p>
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+</p>
+
+</form>
+ 
+
+</body>
+</html>
